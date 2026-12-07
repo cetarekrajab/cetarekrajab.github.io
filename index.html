@@ -1,248 +1,349 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tarek Rajab | Data Science & ML Engineer</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        darkBg: '#0b0f19',
-                        cardBg: '#111827',
-                        accentBlue: '#3b82f6',
-                        accentPurple: '#8b5cf6',
-                    }
-                }
-            }
-        }
-    </script>
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarek Rajab | Data Science &amp; Machine Learning Engineer</title>
+<meta name="description" content="Tarek Rajab is a B.Tech Computer Science and Engineering student at PDEU specializing in Data Science and AI (Class of 2027), building projects in computer vision, NLP, predictive modelling and PySpark.">
+<meta name="author" content="Tarek Rajab">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tarek Rajab | Data Science &amp; Machine Learning Engineer">
+<meta property="og:description" content="B.Tech CSE student (Class of 2027) with projects in computer vision, NLP, predictive modelling and PySpark.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1116'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%235eead4' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+try {
+  var t = localStorage.getItem("theme");
+  if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+</script>
 </head>
-<body class="bg-darkBg text-slate-200 font-sans antialiased selection:bg-accentBlue selection:text-white">
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Navbar -->
-    <nav class="fixed top-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-slate-800">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="font-bold text-xl tracking-tight text-white hover:text-accentBlue transition">Tarek Rajab<span class="text-accentBlue">.</span></a>
-            <div class="hidden md:flex space-x-8 text-sm font-medium">
-                <a href="#about" class="hover:text-accentBlue transition">About</a>
-                <a href="#projects" class="hover:text-accentBlue transition">Projects</a>
-                <a href="#skills" class="hover:text-accentBlue transition">Skills</a>
-                <a href="#experience" class="hover:text-accentBlue transition">Experience</a>
-                <a href="#contact" class="hover:text-accentBlue transition">Contact</a>
-            </div>
-        </div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Tarek Rajab, back to top">Tarek Rajab</a>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <div class="header-actions">
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch colour theme">
+        <span aria-hidden="true" class="theme-glyph"></span>
+      </button>
+      <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span aria-hidden="true" class="burger"></span>
+      </button>
+    </div>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <section id="about" class="pt-32 pb-20 max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-12">
-        <div class="flex-1 space-y-6">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-accentBlue text-xs font-semibold">
-                <span class="w-2 h-2 rounded-full bg-accentBlue animate-pulse"></span> Available for DS & ML Roles (2027)
+<main id="main">
+  <section id="top" class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">B.Tech Computer Science &amp; Engineering · PDEU · Class of 2027</p>
+      <h1>Building data and machine learning systems, from feature engineering to a working app.</h1>
+      <p class="lead">I am a computer science undergraduate specialising in data science and AI. My projects cover computer vision, NLP, predictive modelling and distributed data processing, with a focus on leakage-free evaluation and deployable pipelines.</p>
+      <p class="availability"><span class="dot" aria-hidden="true"></span>Seeking a 3–4 month Data Science, ML or Software Engineering internship starting January 2027</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn" href="#contact">Contact me</a>
+        <a class="btn btn-ghost" href="https://github.com/cetarekrajab" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/tarek-rajab/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container two-col">
+      <h2 class="section-title">About</h2>
+      <div class="prose">
+        <p>I study Computer Science and Engineering at Pandit Deendayal Energy University with a specialisation in Data Science and Artificial Intelligence. Coursework includes machine learning, deep learning, NLP, pattern recognition, big data analytics, data intelligence and modelling, database systems and probability and statistics.</p>
+        <p>Before moving to computer science I completed two years of biomedical engineering at Damascus University, which is why healthcare AI and predictive modelling are the applications I find most interesting. My projects pair modelling with the engineering around it: subject-isolated data splits, fold-isolated preprocessing, REST APIs, containers and interactive dashboards.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Featured projects</h2>
+        <p class="section-sub">Three in-depth write-ups, one data engineering project, and two supporting projects. Open <em>Technical details</em> on any card.</p>
+      </div>
+
+      <div class="project-list">
+
+        <article class="project reveal">
+          <header class="project-head">
+            <p class="tag-line"><span class="tag tag-accent">Data Science · ML</span><span class="meta">Aug – Nov 2026 · Team project</span></p>
+            <h3>Automated Pain Intensity Estimation from Facial Micro-Expressions</h3>
+            <p class="summary">A four-class PyTorch classifier that estimates pain intensity, from no pain (C0) to high pain (C3), using facial Action Unit features from the BioVid Heat Pain Database.</p>
+          </header>
+          <details>
+            <summary>Technical details</summary>
+            <div class="detail-grid">
+              <div>
+                <h4>Approach</h4>
+                <ul>
+                  <li>Extracted 20 Facial Action Unit intensity features per frame with Py-Feat, MediaPipe and OpenCV on BioVid Part B frames.</li>
+                  <li>Trained a 4-class multi-layer perceptron in PyTorch on the extracted features.</li>
+                  <li>Applied median imputation and feature scaling inside each fold to keep evaluation clean.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Evaluation and rigor</h4>
+                <ul>
+                  <li>Enforced subject-isolated partitioning through a saved split file so test subjects are never seen in training.</li>
+                  <li>Benchmarked across subject splits, tracking loss curves, per-class metrics and confusion matrices.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Delivery</h4>
+                <ul>
+                  <li>Streamlit analytics interface with feature missingness reports, subject-level accuracy breakdowns and AU correlation matrices.</li>
+                </ul>
+              </div>
             </div>
-            <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
-                Data Science & <br><span class="bg-gradient-to-r from-accentBlue to-accentPurple bg-clip-text text-transparent">Machine Learning</span> Engineer
-            </h1>
-            <p class="text-slate-400 text-lg leading-relaxed max-w-2xl">
-                B.Tech Computer Science & Engineering student at <strong class="text-slate-200">Pandit Deendayal Energy University (PDEU)</strong>. Building end-to-end ML pipelines, computer vision models, distributed big data architectures, and NLP systems.
-            </p>
-            <div class="flex flex-wrap gap-4 pt-2">
-                <a href="#projects" class="px-6 py-3 rounded-lg bg-accentBlue hover:bg-blue-600 font-semibold text-white transition shadow-lg shadow-blue-500/20 flex items-center gap-2">
-                    View Projects <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-                <a href="https://linkedin.com/in/tarekrajab" target="_blank" class="px-6 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 font-semibold text-white border border-slate-700 transition flex items-center gap-2">
-                    <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn
-                </a>
-                <a href="https://github.com/cetarekrajab" target="_blank" class="px-6 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 font-semibold text-white border border-slate-700 transition flex items-center gap-2">
-                    <i data-lucide="github" class="w-4 h-4"></i> GitHub
-                </a>
+          </details>
+          <footer class="project-foot">
+            <ul class="chips" aria-label="Technologies"><li>PyTorch</li><li>Py-Feat</li><li>MediaPipe</li><li>OpenCV</li><li>Streamlit</li></ul>
+            <a class="repo-link" href="https://github.com/cetarekrajab/Automated-Pain-Intensity-Estimation" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </footer>
+        </article>
+
+        <article class="project reveal">
+          <header class="project-head">
+            <p class="tag-line"><span class="tag tag-accent">Machine Learning</span><span class="meta">Nov 2026</span></p>
+            <h3>League of Legends High-Diamond Match Win Prediction</h3>
+            <p class="summary">An end-to-end classification pipeline that predicts match outcome at the 10-minute mark from 9,879 high-diamond ranked games, served through a Flask web app.</p>
+            <dl class="stats">
+              <div><dt>Test accuracy</dt><dd>71.86%</dd></div>
+              <div><dt>ROC-AUC</dt><dd>0.8103</dd></div>
+              <div><dt>Log loss</dt><dd>0.5255</dd></div>
+              <div><dt>Games</dt><dd>9,879</dd></div>
+            </dl>
+          </header>
+          <details>
+            <summary>Technical details</summary>
+            <div class="detail-grid">
+              <div>
+                <h4>Feature engineering</h4>
+                <ul>
+                  <li>Built 14 net differential features across gold, experience, kills, objectives (Dragons and Heralds) and vision control to reduce feature collinearity.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Models</h4>
+                <ul>
+                  <li>Custom L2-regularised logistic regression.</li>
+                  <li>Feedforward neural network (hidden size 4, L2 of 0.001) trained with early stopping, which stopped at 31 epochs.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Evaluation and delivery</h4>
+                <ul>
+                  <li>Stratified 5-fold cross-validation with fold-isolated scaling.</li>
+                  <li>Flask application for real-time win probability estimation.</li>
+                </ul>
+              </div>
             </div>
+          </details>
+          <footer class="project-foot">
+            <ul class="chips" aria-label="Technologies"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>Flask</li></ul>
+            <a class="repo-link" href="https://github.com/cetarekrajab/LoL-Match-Win-Prediction" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </footer>
+        </article>
+
+        <article class="project reveal">
+          <header class="project-head">
+            <p class="tag-line"><span class="tag tag-accent">NLP</span><span class="tag tag-status">In development</span><span class="meta">Sep 2026 – Present</span></p>
+            <h3>TiltCheck: Multi-Class Esports Chat Toxicity Classifier</h3>
+            <p class="summary">An NLP pipeline that classifies competitive gaming chat into seven labels: clean, tilt, toxic, insult, griefing, identity attack and threat.</p>
+          </header>
+          <details>
+            <summary>Technical details</summary>
+            <div class="detail-grid">
+              <div>
+                <h4>Approach</h4>
+                <ul>
+                  <li>Benchmarking a TF-IDF baseline against fine-tuned DistilRoBERTa-base and BERT.</li>
+                  <li>Handling severe class imbalance with weighted loss functions and stratified cross-validation.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Analysis</h4>
+                <ul>
+                  <li>Token-level feature importance analysis.</li>
+                  <li>Inference latency optimisation aimed at real-time chat moderation.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+          <footer class="project-foot">
+            <ul class="chips" aria-label="Technologies"><li>PyTorch</li><li>Hugging Face Transformers</li><li>Scikit-learn</li></ul>
+            <a class="repo-link" href="https://github.com/cetarekrajab/TiltCheck" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </footer>
+        </article>
+
+        <article class="project reveal">
+          <header class="project-head">
+            <p class="tag-line"><span class="tag tag-accent">Data Engineering</span><span class="meta">Jan – Apr 2026</span></p>
+            <h3>Football BDA Analytics Backend</h3>
+            <p class="summary">A containerised big data analytics backend that exposes sports analytics queries through a REST API, built on PySpark and Flask.</p>
+          </header>
+          <details>
+            <summary>Technical details</summary>
+            <div class="detail-grid">
+              <div>
+                <h4>Architecture</h4>
+                <ul>
+                  <li>RESTful Flask endpoints to process, filter and serve analytics queries over large datasets.</li>
+                  <li>PySpark DataFrames and SQL transformations for memory-efficient batch processing and aggregation.</li>
+                  <li>Docker packaging for reproducible deployments.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+          <footer class="project-foot">
+            <ul class="chips" aria-label="Technologies"><li>PySpark</li><li>Flask</li><li>Docker</li><li>SQL</li></ul>
+            <a class="repo-link" href="https://github.com/cetarekrajab/Football-BDA-Backend" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </footer>
+        </article>
+      </div>
+
+      <h3 class="subhead">Supporting projects</h3>
+      <div class="mini-grid">
+        <article class="mini reveal">
+          <p class="tag-line"><span class="tag">Predictive Analytics</span><span class="meta">Jun 2026 – Present</span></p>
+          <h4>Laptop Performance and Lifespan Forecasting Model</h4>
+          <p>Curated a dataset of 239 laptop hardware records and built a Random Forest regression pipeline in Scikit-learn to predict lifespan metrics from component specifications. Added an interactive Power BI dashboard with dynamic filtering, component reliability scoring and trend forecasting. The dataset is small, so results are exploratory.</p>
+          <ul class="chips" aria-label="Technologies"><li>Scikit-learn</li><li>Pandas</li><li>Power BI</li></ul>
+          <a class="repo-link" href="https://github.com/cetarekrajab/Predicting-Laptops-Lifespan" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+        <article class="mini reveal">
+          <p class="tag-line"><span class="tag">Embedded · Signal Processing</span><span class="meta">Oct – Nov 2026</span></p>
+          <h4>Sonic Alert: Edge-Triggered Sound Event Detection System</h4>
+          <p>Designed an ESP32 and INMP441 microphone system that isolates acoustic events from background noise using frequency band filtering, sustained amplitude thresholds and duration checks, then sends real-time Telegram alerts. Prototyped in Wokwi for VS Code.</p>
+          <ul class="chips" aria-label="Technologies"><li>ESP32</li><li>C++</li><li>Telegram Bot API</li></ul>
+          <a class="repo-link" href="https://github.com/cetarekrajab/Sonic-Alert-ESP32" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Technical skills</h2>
+        <p class="section-sub">Everything listed here is used in a project above or covered in coursework or certification, as noted.</p>
+      </div>
+      <div class="skill-grid">
+        <div class="skill reveal">
+          <h3>Programming languages</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>C++</li><li>Java</li><li>C</li></ul>
         </div>
-    </section>
-
-    <!-- Tech Stack Grid -->
-    <section id="skills" class="py-16 bg-slate-900/50 border-y border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-6">
-            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-2">
-                <i data-lucide="code" class="text-accentBlue"></i> Technical Stack
-            </h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="p-4 rounded-xl bg-cardBg border border-slate-800">
-                    <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">ML & Deep Learning</h3>
-                    <p class="text-white font-medium text-sm">PyTorch, TensorFlow, OpenCV, Py-Feat, MediaPipe, Hugging Face</p>
-                </div>
-                <div class="p-4 rounded-xl bg-cardBg border border-slate-800">
-                    <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Languages & Core</h3>
-                    <p class="text-white font-medium text-sm">Python, SQL, C++, Java, R, C</p>
-                </div>
-                <div class="p-4 rounded-xl bg-cardBg border border-slate-800">
-                    <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Data & Big Data</h3>
-                    <p class="text-white font-medium text-sm">PySpark, Pandas, NumPy, Power BI, Docker</p>
-                </div>
-                <div class="p-4 rounded-xl bg-cardBg border border-slate-800">
-                    <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Cloud & Edge</h3>
-                    <p class="text-white font-medium text-sm">AWS (S3, Data Lakes), Flask, Streamlit, ESP32</p>
-                </div>
-            </div>
+        <div class="skill reveal">
+          <h3>Data science and analytics</h3>
+          <ul class="chips"><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Exploratory data analysis</li><li>Predictive modelling</li><li>Power BI</li></ul>
         </div>
-    </section>
-
-    <!-- Flagship Projects -->
-    <section id="projects" class="py-20 max-w-6xl mx-auto px-6">
-        <div class="flex justify-between items-end mb-12">
-            <div>
-                <h2 class="text-3xl font-bold text-white mb-2">Flagship Projects</h2>
-                <p class="text-slate-400">Engineering-grade repositories and production ML implementations</p>
-            </div>
+        <div class="skill reveal">
+          <h3>Machine learning and deep learning</h3>
+          <ul class="chips"><li>PyTorch</li><li>Hugging Face Transformers</li><li>OpenCV</li><li>MediaPipe</li><li>Py-Feat</li><li>NLP</li><li>Computer vision</li></ul>
+          <p class="note">Coursework: TensorFlow, CNNs, pattern recognition</p>
         </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-            <!-- Card 1 -->
-            <div class="bg-cardBg rounded-xl p-6 border border-slate-800 hover:border-accentBlue/50 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-2.5 py-1 rounded text-xs font-semibold bg-purple-500/10 text-purple-400 border border-purple-500/20">Computer Vision</span>
-                        <a href="https://github.com/cetarekrajab/Automated-Pain-Intensity-Estimation" target="_blank" class="text-slate-400 hover:text-white"><i data-lucide="external-link" class="w-5 h-5"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Automated Pain Intensity Estimation</h3>
-                    <p class="text-slate-400 text-sm mb-4">4-class PyTorch MLP estimating pain intensity (C0–C3) from BioVid Part B micro-expressions with Py-Feat AU detectors and Streamlit interface.</p>
-                </div>
-                <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800/80 text-xs font-mono text-slate-300">
-                    <span>PyTorch</span> • <span>OpenCV</span> • <span>Streamlit</span>
-                </div>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="bg-cardBg rounded-xl p-6 border border-slate-800 hover:border-accentBlue/50 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-2.5 py-1 rounded text-xs font-semibold bg-blue-500/10 text-accentBlue border border-blue-500/20">NLP / Transformers</span>
-                        <a href="https://github.com/cetarekrajab/TiltCheck" target="_blank" class="text-slate-400 hover:text-white"><i data-lucide="external-link" class="w-5 h-5"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">TiltCheck Toxicity Classifier</h3>
-                    <p class="text-slate-400 text-sm mb-4">7-label esports chat classifier benchmarking TF-IDF baselines against fine-tuned DistilRoBERTa models handling class imbalance.</p>
-                </div>
-                <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800/80 text-xs font-mono text-slate-300">
-                    <span>PyTorch</span> • <span>Transformers</span> • <span>Scikit-Learn</span>
-                </div>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="bg-cardBg rounded-xl p-6 border border-slate-800 hover:border-accentBlue/50 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-2.5 py-1 rounded text-xs font-semibold bg-green-500/10 text-green-400 border border-green-500/20">Big Data</span>
-                        <a href="https://github.com/cetarekrajab/Football-BDA-Backend" target="_blank" class="text-slate-400 hover:text-white"><i data-lucide="external-link" class="w-5 h-5"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Football BDA Analytics Backend</h3>
-                    <p class="text-slate-400 text-sm mb-4">Containerized distributed analytics backend leveraging PySpark and Flask REST APIs for scalable query processing.</p>
-                </div>
-                <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800/80 text-xs font-mono text-slate-300">
-                    <span>PySpark</span> • <span>Docker</span> • <span>Flask</span>
-                </div>
-            </div>
-
-            <!-- Card 4 -->
-            <div class="bg-cardBg rounded-xl p-6 border border-slate-800 hover:border-accentBlue/50 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-2.5 py-1 rounded text-xs font-semibold bg-blue-500/10 text-accentBlue border border-blue-500/20">Machine Learning</span>
-                        <a href="https://github.com/cetarekrajab/LoL-Match-Win-Prediction" target="_blank" class="text-slate-400 hover:text-white"><i data-lucide="external-link" class="w-5 h-5"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">LoL High-Diamond Match Win Predictor</h3>
-                    <p class="text-slate-400 text-sm mb-4">Predictive model trained on 9,879 games utilizing 14 net differential metrics (71.86% accuracy, 0.8103 ROC-AUC).</p>
-                </div>
-                <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800/80 text-xs font-mono text-slate-300">
-                    <span>Scikit-Learn</span> • <span>Flask</span> • <span>Pandas</span>
-                </div>
-            </div>
-
-            <!-- Card 5 -->
-            <div class="bg-cardBg rounded-xl p-6 border border-slate-800 hover:border-accentBlue/50 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-2.5 py-1 rounded text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">IoT / Edge AI</span>
-                        <a href="https://github.com/cetarekrajab/Sonic-Alert-ESP32" target="_blank" class="text-slate-400 hover:text-white"><i data-lucide="external-link" class="w-5 h-5"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Sonic Alert ESP32 Event Detector</h3>
-                    <p class="text-slate-400 text-sm mb-4">Edge acoustic event detection with INMP441 MEMS mic, frequency band filtering, and automated Telegram alerts.</p>
-                </div>
-                <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800/80 text-xs font-mono text-slate-300">
-                    <span>ESP32</span> • <span>C++</span> • <span>Telegram API</span>
-                </div>
-            </div>
-
-            <!-- Card 6 -->
-            <div class="bg-cardBg rounded-xl p-6 border border-slate-800 hover:border-accentBlue/50 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-2.5 py-1 rounded text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Predictive Analytics</span>
-                        <a href="https://github.com/cetarekrajab/Predicting-Laptops-Lifespan" target="_blank" class="text-slate-400 hover:text-white"><i data-lucide="external-link" class="w-5 h-5"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Laptop Lifespan Model & Power BI</h3>
-                    <p class="text-slate-400 text-sm mb-4">Random Forest regression pipeline modeling machine performance longevity paired with an interactive Power BI dashboard.</p>
-                </div>
-                <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800/80 text-xs font-mono text-slate-300">
-                    <span>Power BI</span> • <span>Random Forest</span> • <span>EDA</span>
-                </div>
-            </div>
-
+        <div class="skill reveal">
+          <h3>Data processing</h3>
+          <ul class="chips"><li>PySpark</li><li>Spark SQL</li><li>Batch aggregation</li></ul>
         </div>
-    </section>
-
-    <!-- Experience & Education -->
-    <section id="experience" class="py-16 bg-slate-900/50 border-t border-slate-800">
-        <div class="max-w-4xl mx-auto px-6">
-            <h2 class="text-3xl font-bold text-white mb-10 text-center">Education & Experience</h2>
-            <div class="space-y-8 border-l-2 border-slate-800 pl-6 ml-4">
-                
-                <div class="relative">
-                    <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-accentBlue ring-4 ring-darkBg"></span>
-                    <span class="text-xs font-semibold text-accentBlue">Aug 2023 – Jun 2027</span>
-                    <h3 class="text-lg font-bold text-white">B.Tech in Computer Science & Engineering (Data Science & AI)</h3>
-                    <p class="text-slate-400 text-sm">Pandit Deendayal Energy University (PDEU) • Gandhinagar, India</p>
-                </div>
-
-                <div class="relative">
-                    <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-700 ring-4 ring-darkBg"></span>
-                    <span class="text-xs font-semibold text-slate-400">Oct 2021 – Aug 2023</span>
-                    <h3 class="text-lg font-bold text-white">B.Eng in Biomedical Engineering</h3>
-                    <p class="text-slate-400 text-sm">Damascus University • Damascus, Syria</p>
-                </div>
-
-                <div class="relative">
-                    <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-700 ring-4 ring-darkBg"></span>
-                    <span class="text-xs font-semibold text-slate-400">July 2024</span>
-                    <h3 class="text-lg font-bold text-white">Civic & Social Service Intern</h3>
-                    <p class="text-slate-400 text-sm">Rotary Club Physiotherapy Center</p>
-                </div>
-
-            </div>
+        <div class="skill reveal">
+          <h3>Backend and applications</h3>
+          <ul class="chips"><li>Flask</li><li>REST APIs</li><li>Streamlit</li></ul>
         </div>
-    </section>
-
-    <!-- Footer / Contact -->
-    <footer id="contact" class="py-12 border-t border-slate-800 text-center">
-        <div class="max-w-6xl mx-auto px-6 space-y-4">
-            <h2 class="text-2xl font-bold text-white">Let's Connect</h2>
-            <p class="text-slate-400 text-sm">Open for Data Science, Machine Learning, and Software Engineering opportunities.</p>
-            <div class="flex justify-center space-x-6 pt-2">
-                <a href="mailto:cetarekrajab@gmail.com" class="text-slate-400 hover:text-accentBlue transition"><i data-lucide="mail" class="w-6 h-6"></i></a>
-                <a href="https://linkedin.com/in/tarekrajab" target="_blank" class="text-slate-400 hover:text-accentBlue transition"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
-                <a href="https://github.com/cetarekrajab" target="_blank" class="text-slate-400 hover:text-accentBlue transition"><i data-lucide="github" class="w-6 h-6"></i></a>
-            </div>
-            <p class="text-xs text-slate-600 pt-6">© Tarek Rajab. Hosted on GitHub Pages.</p>
+        <div class="skill reveal">
+          <h3>Databases</h3>
+          <ul class="chips"><li>SQL</li><li>MySQL</li></ul>
+          <p class="note">Coursework: Database Management Systems</p>
         </div>
-    </footer>
+        <div class="skill reveal">
+          <h3>Cloud and development tools</h3>
+          <ul class="chips"><li>Docker</li><li>Git</li><li>GitHub</li><li>ESP32</li></ul>
+          <p class="note">AWS certified: data lakes and streaming analytics</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script>
-        lucide.createIcons();
-    </script>
+  <section id="background" class="section">
+    <div class="container">
+      <h2 class="section-title">Education and experience</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="when">Aug 2023 – Jun 2027 (expected)</p>
+          <h3>B.Tech, Computer Science and Engineering</h3>
+          <p class="where">Pandit Deendayal Energy University (PDEU), Gandhinagar, India</p>
+          <p>Specialisation in Data Science and Artificial Intelligence. Coursework: Machine Learning, Natural Language Processing, Pattern Recognition, Big Data Analytics, Data Intelligence and Modelling, Probability and Statistics, Database Management Systems, Data Structures and Algorithms.</p>
+        </li>
+        <li class="reveal">
+          <p class="when">Jul 2024 · 1 month</p>
+          <h3>Civic and Social Service Intern</h3>
+          <p class="where">Rotary Club physiotherapy centre, Gandhinagar, India</p>
+          <ul>
+            <li>Supported daily clinical operations, patient scheduling and record-keeping.</li>
+            <li>Guided clients in the safe operation of therapeutic rehabilitation equipment.</li>
+            <li>Coordinated between healthcare staff and patients to keep appointments running smoothly.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <p class="when">Oct 2021 – Aug 2023</p>
+          <h3>B.Eng, Biomedical Engineering</h3>
+          <p class="where">Damascus University, Damascus, Syria</p>
+          <p>Foundational engineering, mathematics and biomedical technology coursework before transferring to computer science.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <ul class="cert-list">
+        <li class="reveal"><div><h3>Building Streaming Data Analytics Solutions on AWS</h3><p>Amazon Web Services · Mar 2026</p></div></li>
+        <li class="reveal"><div><h3>Building Data Lakes on AWS</h3><p>Amazon Web Services · Mar 2026</p></div></li>
+        <li class="reveal"><div><h3>What is Data Science?</h3><p>IBM · Jan 2026</p></div><a href="https://www.coursera.org/account/accomplishments/records/2T992AOVDKPV" target="_blank" rel="noopener noreferrer">Verify ↗</a></li>
+        <li class="reveal"><div><h3>Understanding Basic SQL Syntax</h3><p>Coursera · Dec 2024</p></div><a href="https://www.coursera.org/account/accomplishments/records/4Z70BAILCBV6" target="_blank" rel="noopener noreferrer">Verify ↗</a></li>
+        <li class="reveal"><div><h3>Data Structures and Backend with Java</h3><p>Board Infinity · Dec 2024</p></div><a href="https://www.coursera.org/account/accomplishments/records/P40NUFQI5HC9" target="_blank" rel="noopener noreferrer">Verify ↗</a></li>
+        <li class="reveal"><div><h3>Introduction to APIs in Google</h3><p>Google Cloud Skills Boost · Dec 2024</p></div><a href="https://www.coursera.org/account/accomplishments/records/V3GF672DWXK1" target="_blank" rel="noopener noreferrer">Verify ↗</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="lead">I am looking for a data science, machine learning or software engineering internship of 3–4 months starting in January 2027, on-site, hybrid or remote. The fastest way to reach me is email.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:cetarekrajab@gmail.com">cetarekrajab@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/tarek-rajab/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/cetarekrajab" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year">2026</span> Tarek Rajab</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
 </body>
 </html>
